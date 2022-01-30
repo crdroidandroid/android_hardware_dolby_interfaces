@@ -1,0 +1,7 @@
+package vendor.dolby.ms12@1.0;
+
+interface IMs12Callback {
+    oneway atmosDecodingAndRenderingChanged(
+            bool val
+        );
+};

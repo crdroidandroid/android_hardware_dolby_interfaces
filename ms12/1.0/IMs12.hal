@@ -1,0 +1,215 @@
+package vendor.dolby.ms12@1.0;
+
+import IMs12Callback;
+
+interface IMs12 {
+    setPcmPlaybackStreamGain(
+            float val
+        ) generates (
+            Result ret
+        );
+
+    clearCallback(
+        ) generates (
+            Result ret
+        );
+
+    getDrcBoostStrengthStereoRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    getAacProgramReferenceLevelRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setAudioDumpOn(
+            bool val
+        ) generates (
+            Result ret
+        );
+
+    setVirtualizerMode(
+            DeviceType val1,
+            VirtualizerMode val2
+        ) generates (
+            Result ret
+        );
+
+    getDrcCutStrengthStereoRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    getDrcCutStrengthMultichannelRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setAc4DialogueEnhancerStrength(
+            uint32_t val
+        ) generates (
+            Result ret
+        );
+
+    setMultichannelOutputDrc(
+            uint32_t val1,
+            uint32_t val2,
+            DrcMode val3
+        ) generates (
+            Result ret
+        );
+
+    getSupportedVirtualizerModes(
+        ) generates (
+            vec<VirtualizerMode> ret
+        );
+
+    setAudioDumpFileMode(
+            AudioDumpFileMode val
+        ) generates (
+            Result ret
+        );
+
+    getPcmPlaybackStreamGainRange(
+        ) generates (
+            float[2] ret
+        );
+
+    getVirtualizerSurroundBoostStrengthRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setCallback(
+            IMs12Callback cbk
+        ) generates (
+            Result ret
+        );
+
+    setStereoOutputDrc(
+            uint32_t val1,
+            uint32_t val2,
+            DrcMode val3,
+            DownmixMode val4
+        ) generates (
+            Result ret
+        );
+
+    setVolumeLevelerMode(
+            VolumeLevelerMode val
+        ) generates (
+            Result ret
+        );
+
+    setSpeakerVirtualizerStartFrequency(
+            uint32_t val
+        ) generates (
+            Result ret
+        );
+
+    getVolumeLevelerStrengthRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    getDialogueEnhancerStrengthRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setVirtualizerSurroundBoostStrength(
+            uint32_t val
+        ) generates (
+            Result ret
+        );
+
+    getAc4DialogueEnhancerStrengthRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setAc4PresentationPreferences(
+            PresentationMode val1,
+            PresentationAssociatedType val2,
+            string val3,
+            string val4
+        ) generates (
+            Result ret
+        );
+
+    setSpeakerVirtualizerAngle(
+            uint32_t val
+        ) generates (
+            Result ret
+        );
+
+    getDrcBoostStrengthMultichannelRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    getSpeakerVirtualizerAngleRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setContinuousOutputOn(
+            bool val
+        ) generates (
+            Result ret
+        );
+
+    getHeadphoneVirtualizerReverbStrengthRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setBitstreamOutputChannelMode(
+            OutputChannelMode val
+        ) generates (
+            Result ret
+        );
+
+    isFeatureSupported(
+            Feature val
+        ) generates (
+            Result ret
+        );
+
+    lockBitstreamOutputToAtmos(
+            bool val
+        ) generates (
+            Result ret
+        );
+
+    setAacProgramReferenceLevel(
+            uint32_t val
+        ) generates (
+            Result ret
+        );
+
+    getSpeakerVirtualizerStartFrequencyRange(
+        ) generates (
+            uint32_t[2] ret
+        );
+
+    setDialogueEnhancerStrength(
+            uint32_t val
+        ) generates (
+            Result ret
+        );
+
+    setVolumeLevelerStrength(
+            uint32_t val
+        ) generates (
+            Result ret
+        );
+
+    setHeadphoneVirtualizerReverbStrength(
+            int32_t val
+        ) generates (
+            Result ret
+        );
+};
