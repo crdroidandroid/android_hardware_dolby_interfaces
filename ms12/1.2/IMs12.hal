@@ -1,0 +1,18 @@
+package vendor.dolby.ms12@1.2;
+
+import vendor.dolby.ms12@1.0::Result;
+import vendor.dolby.ms12@1.1;
+
+interface IMs12 extends vendor.dolby.ms12@1.1::IMs12 {
+    setAssociatedMixingOn(
+            bool val
+        ) generates (
+            Result ret
+        );
+
+    allowAtmosBitstreamOutput(
+            bool val
+        ) generates (
+            Result ret
+        );
+};

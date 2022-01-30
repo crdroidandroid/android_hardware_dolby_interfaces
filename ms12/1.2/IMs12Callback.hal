@@ -1,0 +1,9 @@
+package vendor.dolby.ms12@1.2;
+
+import vendor.dolby.ms12@1.1;
+
+interface IMs12Callback extends vendor.dolby.ms12@1.1::IMs12Callback {
+    oneway highestOutputChannelCapabilityChanged(
+            OutputChannelCapability val
+        );
+};

@@ -1,0 +1,7 @@
+package vendor.dolby.ms12@1.2;
+
+enum OutputChannelCapability : uint32_t {
+    STEREO,
+    SURROUND,
+    ATMOS
+};
