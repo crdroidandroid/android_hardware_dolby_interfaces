@@ -1,0 +1,19 @@
+package vendor.dolby.ms12@1.1;
+
+import vendor.dolby.ms12@1.0;
+
+interface IMs12 extends vendor.dolby.ms12@1.0::IMs12 {
+    stopDiagnostics(
+        );
+
+    getDiagnostics(
+        ) generates (
+            string ret
+        );
+
+    startDiagnostics(
+        );
+
+    clearDiagnostics(
+        );
+};
