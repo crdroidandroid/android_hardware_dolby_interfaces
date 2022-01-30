@@ -1,0 +1,30 @@
+package vendor.dolby.audio.measurement@1.0;
+
+interface ILatencyReporter {
+    scan(
+            string val1,
+            int64_t val2,
+            float val3,
+            Format val4,
+            uint32_t val5,
+            uint32_t val6,
+            vec<uint8_t> val7
+        );
+
+    clear(
+        );
+
+    getLatencyReport(
+        ) generates (
+            string val
+        );
+
+    setActivationDelay(
+            uint32_t val
+        );
+
+    now(
+        ) generates (
+            int64_t ret
+        );
+};

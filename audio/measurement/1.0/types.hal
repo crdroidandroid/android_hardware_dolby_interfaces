@@ -1,0 +1,9 @@
+package vendor.dolby.audio.measurement@1.0;
+
+enum Format : uint32_t {
+    PCM_16_BIT,
+    PCM_FLOAT,
+    AC3,
+    E_AC3,
+    MAT_2_0
+};
